@@ -91,7 +91,6 @@ Public repositories with recent pushes, refreshed automatically every six hours.
 
 <!--START_SECTION:activity-->
 - `PUSH` · **1 commit** to [Aromal-m-b/portfolio](https://github.com/Aromal-m-b/portfolio) · Dec 04, 2026
-- `PUSH` · **1 commit** to [Aromal-m-b/review-agent-sandbox](https://github.com/Aromal-m-b/review-agent-sandbox) · Nov 17, 2026
 <!--END_SECTION:activity-->
 
 ### `07 / CONTRIBUTION SIGNAL`
